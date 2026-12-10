@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetailSight Solutions | Remote Retail Monitoring &amp; Quality Assurance</title>
+<meta name="description" content="Remote retail monitoring and quality assurance outsourcing for US wireless dealers and multi-location retailers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ICON SPRITE: reuse with <svg class="ico"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3-6 6.5-6s6 2 6.5 6M16 4.5a3.5 3.5 0 010 7M18 14c2 .6 3.3 2.5 3.5 6"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15v3M12 10v8M17 6v12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3.5 3.5 0 006 0zM19 7l-3 7a3.5 3.5 0 006 0z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo" aria-label="RetailSight Solutions home"><img src="logo.png" alt="RetailSight Solutions"></a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#process">How we work</a>
+      <a href="#industries">Industries</a><a href="#why">Why us</a><a href="#reports">Sample reports</a>
+      <a href="#security">Security</a><a href="#contact" class="btn btn-sm">Request consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <!-- Animated hero background -->
+  <div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="tag">Visibility. Accuracy. Accountability.</p>
+      <h1>Smarter Retail Monitoring. Better Business Decisions.</h1>
+      <p class="lead">Helping retail businesses improve operational visibility, transaction accuracy, and accountability through structured remote monitoring and quality assurance services.</p>
+      <div class="cta-row"><a href="#contact" class="btn">Request a consultation</a><a href="#reports" class="btn btn-ghost">View sample report</a></div>
+      <p class="note">Reviews are performed on client-authorized recorded footage. We do not provide live monitoring.</p>
+    </div>
+    <!-- Hero visual: illustrative review log (sample data) -->
+    <div class="panel" aria-label="Illustrative review log">
+      <div class="scan"></div>
+      <div class="panel-head"><span><i class="rec"></i>Review log</span><em>Sample data</em></div>
+      <ul class="log" id="heroLog"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap split">
+    <div>
+      <h2>Structured oversight for the stores you can't be in every day</h2>
+    </div>
+    <div>
+      <p>RetailSight Solutions provides remote retail monitoring and quality assurance outsourcing. We review client-authorized recorded footage and transaction records, then deliver clear, documented findings so owners and managers can act on facts.</p>
+      <p>Our focus is practical: confirm that processes are followed, that transactions match records, and that issues are flagged early in plain, auditable reports.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec alt" id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="sub">Two service areas, each scoped to your business and your policies.</p>
+
+    <!-- Group 1: all CCTV-related services -->
+    <div class="svc-group">
+      <h3 class="group-title">CCTV Surveillance Quality Assurance</h3>
+      <p class="group-note">Based on client-authorized recorded footage. Not live monitoring.</p>
+      <div class="grid g3" id="cctvGrid"></div>
+    </div>
+
+    <!-- Group 2: accounts / data entry / finance -->
+    <div class="svc-group">
+      <h3 class="group-title">Accounts, Data Entry &amp; Finance</h3>
+      <p class="group-note">Back-office support work. This is not tax, legal, or audit advice.</p>
+      <div class="grid g3" id="financeGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <h2>How we work</h2>
+    <p class="sub">A simple, repeatable process from kickoff to reporting.</p>
+    <ol class="steps" id="stepList"></ol>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="sec alt" id="industries">
+  <div class="wrap">
+    <h2>Industries we serve</h2>
+    <div class="chips" id="industryList"></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <h2>Why choose us</h2>
+    <div class="grid g2" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- SAMPLE REPORTS -->
+<section class="sec alt" id="reports">
+  <div class="wrap">
+    <h2>Sample reporting dashboard</h2>
+    <p class="sub">An illustration of report layout. <strong>All figures below are dummy data and do not represent real clients or results.</strong></p>
+    <div class="dash">
+      <div class="dash-top"><span>Monthly summary: Sample Store A</span><em>DUMMY DATA</em></div>
+      <div class="kpis" id="kpis"></div>
+      <div class="dash-body">
+        <div>
+          <h3>Transactions reviewed per week</h3>
+          <div class="bars" id="bars"></div>
+        </div>
+        <div>
+          <h3>Findings by category</h3>
+          <div id="cats"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY & SECURITY -->
+<section class="sec" id="security">
+  <div class="wrap split">
+    <div>
+      <h2>Privacy and data security</h2>
+      <p class="sub">Footage and records are sensitive. We treat them that way.</p>
+    </div>
+    <ul class="ticks" id="secList"></ul>
+  </div>
+</section>
+
+<!-- CONSULTATION + CONTACT -->
+<section class="sec alt" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2>Request a consultation</h2>
+      <p>Tell us about your stores and what you want visibility into. We will reply to discuss scope.</p>
+      <ul class="contact-list">
+        <!-- EDIT: replace placeholders with real details -->
+        <li><b>Email</b> ziyadahmed1699@gmail.com</li>
+        <li><b>Phone</b> +92 341 2862103</li>
+        <li><b>Hours</b> 7 PM to 8 AM </li>
+      </ul>
+    </div>
+    <form id="form" class="form" novalidate>
+      <label>Full name<input name="name" type="text" autocomplete="name" required><small class="err"></small></label>
+      <label>Work email<input name="email" type="email" autocomplete="email" required><small class="err"></small></label>
+      <label>Company<input name="company" type="text" autocomplete="organization" required><small class="err"></small></label>
+      <label>How can we help?<textarea name="message" rows="4" required minlength="10"></textarea><small class="err"></small></label>
+      <button class="btn" type="submit">Send request</button>
+      <p class="form-ok" id="formOk" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><a href="#home" class="logo"><img src="logo.png" alt="RetailSight Solutions"></a><p>Visibility. Accuracy. Accountability.</p></div>
+    <nav><a href="#services">Services</a><a href="#process">How we work</a><a href="#reports">Sample reports</a><a href="#security">Security</a><a href="#contact">Contact</a></nav>
+    <p class="fine">&copy; <span id="yr"></span> RetailSight Solutions. All rights reserved. CCTV reviews are based on client-authorized recorded footage only.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
